@@ -1,8 +1,9 @@
 {
-  "name": "@repo/eslint-config",
+  "name": "@smf/eslint-config",
   "version": "0.0.0",
   "type": "module",
   "private": true,
+  "license": "Apache-2.0",
   "exports": {
     "./base": "./base.js",
     "./next-js": "./next.js",

@@ -1,6 +1,14 @@
 {
-  "name": "with-tailwind",
+  "name": "semicolon-fingers",
   "private": true,
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "@thisispalash",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thisispalash/smf-monorepo"
+  },
+  "homepage": "https://semicolonfingers.com",
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
