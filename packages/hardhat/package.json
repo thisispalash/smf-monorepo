@@ -1,7 +1,12 @@
 {
-  "name": "hardhat",
-  "version": "1.0.0",
+  "name": "@smf/contracts",
+  "version": "0.0.0",
   "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "hardhat compile",
+    "status": "get-info-about-deployments"
+  },
   "devDependencies": {
     "@nomicfoundation/hardhat-ignition": "^3.0.0",
     "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^3.0.0",
