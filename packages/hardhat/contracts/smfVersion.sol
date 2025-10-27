@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 pragma solidity ^0.8.20;
 
-contract smfVersion {
+abstract contract smfVersion {
 
   /** SEMICOLON FINGERS : addressing the global loneliness epidemic.. **/
   

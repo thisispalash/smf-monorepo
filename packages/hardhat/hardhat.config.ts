@@ -14,8 +14,7 @@ const config: HardhatUserConfig = {
         version: "0.8.20",
         settings: {
           optimizer: {
-            enabled: true,
-            runs: 200,
+            viaIR: true,
           },
         },
       },
@@ -35,6 +34,12 @@ const config: HardhatUserConfig = {
       chainType: "l1",
       url: configVariable("SEPOLIA_RPC_URL"),
       accounts: [configVariable("SEPOLIA_PRIVATE_KEY")],
+    },
+    arbSepolia: {
+      type: "http",
+      chainType: "l1",
+      url: configVariable("ARB_SEPOLIA_RPC_URL"),
+      accounts: [configVariable("ARB_SEPOLIA_PRIVATE_KEY")],
     },
   },
 };
